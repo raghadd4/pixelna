@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixelna | Web Design & Development</title>
+<meta name="claude:search" content="Website for Pixelna, a web design and development business. Visitors read the services, pick options in a project builder to get a summary of what would be delivered, and send it by email. Navy, teal and coral.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#F7F4EE;--card:#fff;--text:#14213D;--line:#d9d4ca;--accent:#0b7566;--navy:#14213D;--light:#F7F4EE;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1528;--card:#18233f;--text:#F7F4EE;--line:#34415f;--accent:#3fc7b3}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1528;--card:#18233f;--text:#F7F4EE;--line:#34415f;--accent:#3fc7b3}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 'Space Grotesk',system-ui,sans-serif}
+header{background:var(--navy);color:var(--light);padding:56px 20px}
+.wrap{max-width:860px;margin:auto}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:12px 0}
+.logo{font-weight:700;font-size:1.3rem}.logo i{display:inline-block;width:12px;height:12px;background:#FF7A59;margin-left:3px}
+section{padding:40px 20px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card,fieldset{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0;min-width:0}
+fieldset{margin-bottom:14px}
+legend{font-weight:700;float:left;width:100%;margin-bottom:8px}legend+*{clear:both}
+label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}
+input{accent-color:#0F9D8A;width:18px;height:18px;flex:none}
+input[type=text]{width:100%;height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit}
+.btn{display:inline-block;border:0;border-radius:8px;padding:12px 20px;background:#FF7A59;color:#14213D;font:700 1rem 'Space Grotesk',system-ui,sans-serif;text-decoration:none;cursor:pointer}
+#summary{border:2px solid var(--accent)}
+h3{margin:0 0 6px}a.mail{color:var(--accent);overflow-wrap:anywhere}
+footer{background:var(--navy);color:var(--light);padding:32px 20px}footer a{color:#fff;overflow-wrap:anywhere}
+#mock{--a:#0b6e8a;--on:#fff;--mb:#fff;--mt:#1c2433;--soft:#e8eef2;background:var(--mb);color:var(--mt);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 auto 14px;font-size:13px}
+#mock.phone{max-width:280px}
+.bar{background:var(--soft);padding:6px 10px;letter-spacing:3px}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 14px;font-weight:700}
+.hero{background:var(--a);color:var(--on);padding:26px 14px;text-align:center;font-size:18px;font-weight:700}
+.blk{padding:12px 14px}.row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.phone .row{grid-template-columns:1fr}
+.box{background:var(--soft);border-radius:8px;padding:10px;min-height:44px;overflow-wrap:anywhere}
+.box.pic{min-height:70px}
+.pill{display:inline-block;background:var(--a);color:var(--on);border-radius:20px;padding:4px 12px;margin-top:8px;font-size:12px}
+.views{display:flex;gap:8px;margin-bottom:10px}.views button{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}.views button[aria-pressed=true]{border-color:var(--accent);border-width:2px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="logo">pixelna<i></i></div>
+<h1>Websites and web apps for your business</h1>
+<p>Fast, mobile-friendly and available in Arabic and English.</p>
+<a class="btn" href="#build">Plan your project</a>
+</div></header>
+<main>
+<section class="wrap">
+<h2>What we do</h2>
+<div class="grid">
+<div class="card"><h3>Websites</h3>Business sites and landing pages that present your work clearly.</div>
+<div class="card"><h3>Web apps</h3>Booking, dashboards and accounts built around how you work.</div>
+<div class="card"><h3>Responsive design</h3>Layouts that work on phones, tablets and computers.</div>
+</div>
+</section>
+<section class="wrap" id="build">
+<h2>Build your project</h2>
+<p>Choose what you need and see what you would receive.</p>
+<form id="f">
+<fieldset><legend>I want a</legend>
+<label><input type="radio" name="type" value="Landing page (one page)" checked>Landing page (one page)</label>
+<label><input type="radio" name="type" value="Business website (up to 5 pages)">Business website (up to 5 pages)</label>
+<label><input type="radio" name="type" value="Online store">Online store</label>
+<label><input type="radio" name="type" value="Web app">Web app</label>
+</fieldset>
+<fieldset><legend>Language</legend>
+<label><input type="radio" name="lang" value="English" checked>English</label>
+<label><input type="radio" name="lang" value="Arabic">Arabic</label>
+<label><input type="radio" name="lang" value="Arabic and English">Both</label>
+</fieldset>
+<fieldset><legend>Design style</legend>
+<label><input type="radio" name="style" value="Ocean" checked>Ocean (calm and professional)</label>
+<label><input type="radio" name="style" value="Warm">Warm (friendly, good for food and shops)</label>
+<label><input type="radio" name="style" value="Minimal">Minimal (black and white)</label>
+<label><input type="radio" name="style" value="Night">Night (dark and modern)</label>
+</fieldset>
+<fieldset><legend>Features</legend><div class="grid" id="feats"></div></fieldset>
+<fieldset><legend>About your business (optional)</legend>
+<label for="about">Name and what you do</label>
+<input type="text" id="about" name="about" placeholder="e.g. a dental clinic">
+</fieldset>
+</form>
+<h3>Your design idea</h3>
+<div class="views"><button type="button" id="desk" aria-pressed="true">Computer</button><button type="button" id="mob" aria-pressed="false">Phone</button></div>
+<div id="mock" aria-label="Preview of your design idea"></div>
+<p><small>A rough sketch to show the idea, not the final design.</small></p>
+<div class="card" id="summary" aria-live="polite">
+<h3>What you will receive</h3>
+<div id="out"></div>
+<p><small>This is an initial idea. Final scope, price and timeline are agreed before work starts.</small></p>
+<a class="btn" id="send">Email this summary</a>
+<button class="btn" type="button" id="copy">Copy summary</button>
+<p id="msg" role="status"></p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>Contact us</h2>
+<p>Email: <a href="mailto:pixelnastudio.jo@gmail.com">pixelnastudio.jo@gmail.com</a></p>
+</div></footer>
+<script>
+const EMAIL='pixelnastudio.jo@gmail.com';
+const features={"Contact form":"a form so customers can message you","WhatsApp button":"one-tap chat on WhatsApp","Photo gallery":"a gallery of your work or products","Booking system":"online appointment requests","User accounts":"sign up and log in","Admin dashboard":"a private page to manage your content","Online payments":"checkout through a payment provider (provider fees apply)","Map and location":"a map showing where you are"};
+const f=document.getElementById('f'),out=document.getElementById('out');
+for(const k in features){const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.name='feat';i.value=k;l.append(i,k);document.getElementById('feats').append(l)}
+let text='';
+const themes={Ocean:['#0b6e8a','#fff','#fff','#1c2433','#e8eef2'],Warm:['#a8431f','#fff','#fffaf4','#33231c','#f6e8da'],Minimal:['#222','#fff','#fff','#111','#eee'],Night:['#3fc7b3','#0d1528','#121a2e','#f1f1f1','#22304f']};
+const ar={'Your Business':'اسم مشروعك','Home':'الرئيسية','About':'من نحن','Services':'خدماتنا','Contact':'تواصل معنا','Welcome to':'أهلاً بكم في','Get started':'ابدأ الآن','Product':'منتج','Add to cart':'أضف إلى السلة','Cart':'السلة','Dashboard':'لوحة التحكم','Tasks':'المهام','Reports':'التقارير','Name':'الاسم','Message':'الرسالة','Send':'إرسال','Chat on WhatsApp':'راسلنا على واتساب','Gallery':'معرض الصور','Book an appointment':'احجز موعداً','Log in':'تسجيل الدخول','Admin':'الإدارة','Pay now':'ادفع الآن','Our location':'موقعنا'};
+function el(c,t,...kids){const e=document.createElement('div');e.className=c;if(t)e.textContent=t;e.append(...kids);return e}
+function render(d,type,lang,about){
+const m=document.getElementById('mock'),r=lang==='Arabic',t=s=>r?ar[s]:s;
+['--a','--on','--mb','--mt','--soft'].forEach((v,i)=>m.style.setProperty(v,themes[d.get('style')][i]));
+m.dir=r?'rtl':'ltr';
+const has=k=>d.getAll('feat').includes(k),name=about||t('Your Business');
+const row=(...x)=>el('blk','',el('row','',...x));
+const pill=s=>el('pill',t(s));
+let links=type.startsWith('Business')?['Home','About','Services','Contact'].map(t):[];
+if(type==='Online store')links=[t('Home'),t('Cart')];
+if(has('User accounts'))links.push(t('Log in'));
+if(has('Admin dashboard'))links.push(t('Admin'));
+if(lang==='Arabic and English')links.push('EN | عربي');
+const parts=[el('bar','●●●'),el('nav','',el('',name),el('',links.join('  ·  ')))];
+if(type==='Web app')parts.push(row(el('box',t('Dashboard')),el('box',t('Tasks')),el('box',t('Reports'))),el('blk','',el('box pic',t('Dashboard'))));
+else{parts.push(el('hero',t('Welcome to')+' '+name,el('',''),pill('Get started')));
+if(type==='Online store')parts.push(row(...[1,2,3].map(n=>el('box pic',t('Product')+' '+n,el('',''),pill('Add to cart')))));
+else parts.push(row(el('box',t('Services')),el('box',t('Services')),el('box',t('Services'))))}
+if(has('Photo gallery'))parts.push(el('blk',t('Gallery')),row(el('box pic'),el('box pic'),el('box pic')));
+if(has('Booking system'))parts.push(el('blk','',el('box',t('Book an appointment'),el('',''),pill('Send'))));
+if(has('Contact form'))parts.push(el('blk',t('Contact'),el('box',t('Name')),el('blk',''),el('box',t('Message')),pill('Send')));
+if(has('Online payments'))parts.push(el('blk','',pill('Pay now')));
+if(has('Map and location'))parts.push(el('blk','',el('box pic','📍 '+t('Our location'))));
+if(has('WhatsApp button'))parts.push(el('blk','',pill('Chat on WhatsApp')));
+m.replaceChildren(...parts);
+}
+for(const id of ['desk','mob'])document.getElementById(id).onclick=()=>{const p=id==='mob';document.getElementById('mock').classList.toggle('phone',p);document.getElementById('mob').setAttribute('aria-pressed',p);document.getElementById('desk').setAttribute('aria-pressed',!p)};
+function update(){
+const d=new FormData(f),type=d.get('type'),lang=d.get('lang'),about=d.get('about').trim();
+const items=[type+' in '+lang,'Design that works on phones, tablets and computers'];
+if(type==='Online store')items.push('Product pages and a shopping cart');
+if(type==='Web app')items.push('Screens and a database designed around your tasks');
+d.getAll('feat').forEach(k=>items.push(k+': '+features[k]));
+items.push('Design style: '+d.get('style'));
+render(d,type,lang,about);
+const ul=document.createElement('ul');
+items.forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.append(li)});
+out.replaceChildren(ul);
+text='Hello Pixelna,\n\nI am interested in:\n- '+items.join('\n- ')+(about?'\n\nAbout my business: '+about:'');
+document.getElementById('send').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Project request: '+type)+'&body='+encodeURIComponent(text);
+}
+f.addEventListener('input',update);
+f.addEventListener('submit',e=>e.preventDefault());
+document.getElementById('copy').onclick=async()=>{
+const m=document.getElementById('msg');
+try{await navigator.clipboard.writeText(text);m.textContent='Copied. Paste it into an email to '+EMAIL}
+catch(e){m.textContent=text}
+};
+update();
+</script>
+</body>
+</html>
